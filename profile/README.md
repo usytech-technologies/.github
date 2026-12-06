@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech%20Engineering%20Software%20Banner.png" alt="USYTech Software Engineering Banner" width="100%">
+</p>
 <h1 align="center">USYTech Software</h1>
 
 <h3 align="center">Engineering Software That Scales with Your Business.</h3>
