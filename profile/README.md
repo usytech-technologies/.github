@@ -362,15 +362,9 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ---
 
-## Our Global Offices
-
-With offices across the United States, United Kingdom, and Egypt, we support clients and engineering partnerships worldwide
-
-| Office | Location |
-| --- | --- |
-| United States Office | Santa Clarita, California, United States |
-| United Kingdom Office | Coventry, West Midlands, United Kingdom |
-| Egypt Office | Heliopolis, Cairo, Egypt |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/global-offices.png" width="100%" alt="Our Global Offices — United States, United Kingdom, Egypt">
+</p>
 
 ---
 
