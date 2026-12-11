@@ -44,7 +44,7 @@ From product discovery and design to software engineering and continuous support
 </td>
 <td valign="middle">
 <h3>Executive Leadership &amp; Experience</h3>
-With over 30 years of experience in software delivery and technology leadership, Peter has led engineering at Amazon and IMDb, delivered multi-million-dollar Fortune 500 programs at Accenture and managed software development at Citi
+With over 30 years of experience in software delivery, Peter has led engineering at Amazon and IMDb, delivered multi-million-dollar Fortune 500 programs at Accenture and managed software development at Citi. Today, he leads USYTech and Rover Engineering
 <br><br>
 <strong>Professional Experience</strong><br><br>
 <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/amazon.png" width="95" alt="Amazon"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/imdb.png" width="65" alt="IMDb"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/accenture.png" width="105" alt="Accenture"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/citi.png" width="95" alt="Citibank">
