@@ -51,8 +51,8 @@ With over 30 years of experience in software delivery, Peter has led engineering
 <tr>
 <td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/amazon.png" height="24" align="middle" alt="Amazon"></td>
 <td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/imdb.png" height="24" align="middle" alt="IMDb"></td>
-<td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/accenture.png" height="24" align="middle" alt="Accenture"></td>
-<td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/citi.png" height="24" align="middle" alt="Citibank"></td>
+<td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/accenture.png" height="24" align="top" alt="Accenture"></td>
+<td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/citi.png" height="24" align="top" alt="Citibank"></td>
 </tr>
 </table>
 <hr>
