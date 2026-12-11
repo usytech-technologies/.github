@@ -50,9 +50,9 @@ With over 30 years of experience in software delivery and technology leadership,
 
 <table align="center">
 <tr>
-<td align="center" width="260"><br><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-experience.svg" width="112" alt="30+"><br><br>Years of Experience</td>
-<td align="center" width="260"><br><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-team.svg" width="112" alt="100+"><br><br>Team Members Led</td>
-<td align="center" width="260"><br><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-delivery.svg" width="112" alt="$10M+"><br><br>Annual Delivery Ownership</td>
+<td align="center" width="260"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-experience.svg" width="112" alt="30+"><br>Years of Experience</td>
+<td align="center" width="260"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-team.svg" width="112" alt="100+"><br>Team Members Led</td>
+<td align="center" width="260"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-delivery.svg" width="112" alt="$10M+"><br>Annual Delivery Ownership</td>
 </tr>
 </table>
 
