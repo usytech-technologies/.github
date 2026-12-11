@@ -25,18 +25,7 @@
 <h3 align="center">Social Media &amp; Video</h3>
 
 <p align="center">
-<a href="https://www.linkedin.com/company/usy-tech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/01-linkedin.png" width="110" alt="LinkedIn"></a>
-&nbsp;
-<a href="https://www.facebook.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/02-facebook.png" width="110" alt="Facebook"></a>
-&nbsp;
-<a href="https://www.youtube.com/@USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/03-youtube.png" width="110" alt="YouTube"></a>
-&nbsp;
-
-<a href="https://www.instagram.com/usytech.software/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/04-instagram.png" width="110" alt="Instagram"></a>
-&nbsp;
-<a href="https://x.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/05-x.png" width="110" alt="X"></a>
-&nbsp;
-<a href="https://www.reddit.com/user/USYTech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/06-reddit.png" width="110" alt="Reddit"></a>
+<a href="https://www.linkedin.com/company/usy-tech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/01-linkedin.png" width="96" alt="LinkedIn"></a> &nbsp; <a href="https://www.facebook.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/02-facebook.png" width="96" alt="Facebook"></a> &nbsp; <a href="https://www.youtube.com/@USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/03-youtube.png" width="96" alt="YouTube"></a> &nbsp; <a href="https://www.instagram.com/usytech.software/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/04-instagram.png" width="96" alt="Instagram"></a> &nbsp; <a href="https://x.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/05-x.png" width="96" alt="X"></a> &nbsp; <a href="https://www.reddit.com/user/USYTech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/06-reddit.png" width="96" alt="Reddit"></a>
 </p>
 
 ---
