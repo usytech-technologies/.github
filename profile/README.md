@@ -369,14 +369,33 @@ An AI-powered engineering intelligence platform that transforms project delivery
 <div align="center">
 <table>
 <tr>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/united-states.webp" width="200" alt="United States flag"></td>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/united-kingdom.webp" width="200" alt="United Kingdom flag"></td>
-<td align="center" width="33%"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/egypt.webp" width="200" alt="Egypt flag"></td>
-</tr>
-<tr>
-<td align="center"><h3>United States</h3><strong>California</strong></td>
-<td align="center"><h3>United Kingdom</h3><strong>West Midlands</strong></td>
-<td align="center"><h3>Egypt</h3><strong>Cairo</strong></td>
+<td align="center" width="260">
+<br>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/united-states.webp" height="65" alt="United States flag">
+<br><br>
+<strong>United States</strong>
+<br>
+<sub>California</sub>
+<br><br>
+</td>
+<td align="center" width="260">
+<br>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/united-kingdom.webp" height="65" alt="United Kingdom flag">
+<br><br>
+<strong>United Kingdom</strong>
+<br>
+<sub>West Midlands</sub>
+<br><br>
+</td>
+<td align="center" width="260">
+<br>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/egypt.webp" height="65" alt="Egypt flag">
+<br><br>
+<strong>Egypt</strong>
+<br>
+<sub>Cairo</sub>
+<br><br>
+</td>
 </tr>
 </table>
 </div>
