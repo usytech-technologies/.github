@@ -100,9 +100,6 @@ From product discovery and design to software engineering and continuous support
 
 </div>
 
----: | :---: | :---: | :---: | :---: |
-| 2012 | 47+ | 10+ | 3 | 7 |
-
 ---
 
 ## USYTech Business Portfolio 2027
