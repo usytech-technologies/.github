@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech%20Engineering%20Software%20Banner.png?v=20261211" width="100%" alt="USYTech Software Engineering Banner">
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech%20Engineering%20Software%20Banner.png?v=20261211-02" width="100%" alt="USYTech Software Engineering Banner">
 
 <h1 align="center">USYTech Software</h1>
 
