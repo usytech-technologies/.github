@@ -362,9 +362,24 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/global-offices.png" width="100%" alt="Our Global Offices — United States, United Kingdom, Egypt">
-</p>
+<h2 align="center">Our Global Offices</h2>
+
+<h3 align="center">Three Countries &nbsp; | &nbsp; One Global Vision</h3>
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/united-states.webp" width="200" alt="United States flag"></td>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/united-kingdom.webp" width="200" alt="United Kingdom flag"></td>
+<td align="center" width="33%"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/egypt.webp" width="200" alt="Egypt flag"></td>
+</tr>
+<tr>
+<td align="center"><h3>United States</h3><strong>California</strong></td>
+<td align="center"><h3>United Kingdom</h3><strong>West Midlands</strong></td>
+<td align="center"><h3>Egypt</h3><strong>Cairo</strong></td>
+</tr>
+</table>
+</div>
 
 ---
 
