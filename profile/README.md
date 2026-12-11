@@ -25,7 +25,7 @@
 <h3 align="center">Social Media &amp; Video</h3>
 
 <p align="center">
-<a href="https://www.linkedin.com/company/usy-tech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/01-linkedin.png" width="96" alt="LinkedIn"></a> &nbsp; <a href="https://www.facebook.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/02-facebook.png" width="96" alt="Facebook"></a> &nbsp; <a href="https://www.youtube.com/@USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/03-youtube.png" width="96" alt="YouTube"></a> &nbsp; <a href="https://www.instagram.com/usytech.software/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/04-instagram.png" width="96" alt="Instagram"></a> &nbsp; <a href="https://x.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/05-x.png" width="96" alt="X"></a> &nbsp; <a href="https://www.reddit.com/user/USYTech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/06-reddit.png" width="96" alt="Reddit"></a>
+<a href="https://www.linkedin.com/company/usy-tech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/01-linkedin.png" width="100" alt="LinkedIn"></a> &nbsp; <a href="https://www.facebook.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/02-facebook.png" width="100" alt="Facebook"></a> &nbsp; <a href="https://www.youtube.com/@USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/03-youtube.png" width="100" alt="YouTube"></a> &nbsp; <a href="https://www.instagram.com/usytech.software/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/04-instagram.png" width="100" alt="Instagram"></a> &nbsp; <a href="https://x.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/05-x.png" width="100" alt="X"></a> &nbsp; <a href="https://www.reddit.com/user/USYTech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/06-reddit.png" width="100" alt="Reddit"></a>
 </p>
 
 ---
@@ -33,23 +33,23 @@
 <h3 align="center">Technology Directories</h3>
 
 <p align="center">
-<a href="https://clutch.co/profile/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/07-clutch.png" width="110" alt="Clutch"></a>
+<a href="https://clutch.co/profile/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/07-clutch.png" width="100" alt="Clutch"></a>
 &nbsp; &nbsp;
-<a href="https://techbehemoths.com/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/08-techbehemoths.png" width="110" alt="TechBehemoths"></a>
+<a href="https://techbehemoths.com/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/08-techbehemoths.png" width="100" alt="TechBehemoths"></a>
 &nbsp; &nbsp;
-<a href="https://www.goodfirms.co/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/09-goodfirms.png" width="110" alt="GoodFirms"></a>
+<a href="https://www.goodfirms.co/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/09-goodfirms.png" width="100" alt="GoodFirms"></a>
 &nbsp; &nbsp;
-<a href="https://www.designrush.com/agency/profile/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/10-designrush.png" width="110" alt="DesignRush"></a>
+<a href="https://www.designrush.com/agency/profile/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/10-designrush.png" width="100" alt="DesignRush"></a>
 </p>
 
 <p align="center">
-<a href="https://techreviewer.co/companies/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/11-techreviewer.png" width="110" alt="TechReviewer"></a>
+<a href="https://techreviewer.co/companies/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/11-techreviewer.png" width="100" alt="TechReviewer"></a>
 &nbsp; &nbsp;
-<a href="https://www.sortlist.com/agency/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/12-sortlist.png" width="110" alt="Sortlist"></a>
+<a href="https://www.sortlist.com/agency/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/12-sortlist.png" width="100" alt="Sortlist"></a>
 &nbsp; &nbsp;
-<a href="https://themanifest.com/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/13-the-manifest.png" width="110" alt="The Manifest"></a>
+<a href="https://themanifest.com/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/13-the-manifest.png" width="100" alt="The Manifest"></a>
 &nbsp; &nbsp;
-<a href="https://www.g2.com/products/usytech/reviews"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/14-g2.png" width="110" alt="G2"></a>
+<a href="https://www.g2.com/products/usytech/reviews"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/14-g2.png" width="100" alt="G2"></a>
 </p>
 
 ---
@@ -57,11 +57,11 @@
 <h3 align="center">Design, Portfolio &amp; Development</h3>
 
 <p align="center">
-<a href="https://www.behance.net/usytech-software"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/15-behance.png" width="110" alt="Behance"></a>
+<a href="https://www.behance.net/usytech-software"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/15-behance.png" width="100" alt="Behance"></a>
 &nbsp; &nbsp;
-<a href="https://dribbble.com/usytech-software"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/16-dribbble.png" width="110" alt="Dribbble"></a>
+<a href="https://dribbble.com/usytech-software"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/16-dribbble.png" width="100" alt="Dribbble"></a>
 &nbsp; &nbsp;
-<a href="https://github.com/usytech-technologies"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/17-github.png" width="110" alt="GitHub"></a>
+<a href="https://github.com/usytech-technologies"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/17-github.png" width="100" alt="GitHub"></a>
 </p>
 
 ---
@@ -69,11 +69,11 @@
 <h3 align="center">Corporate Profiles &amp; Reviews</h3>
 
 <p align="center">
-<a href="https://www.crunchbase.com/organization/usy-tech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/18-crunchbase.png" width="110" alt="Crunchbase"></a>
+<a href="https://www.crunchbase.com/organization/usy-tech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/18-crunchbase.png" width="100" alt="Crunchbase"></a>
 &nbsp; &nbsp;
-<a href="https://theorg.com/org/usy-tech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/19-the-org.png" width="110" alt="The Org"></a>
+<a href="https://theorg.com/org/usy-tech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/19-the-org.png" width="100" alt="The Org"></a>
 &nbsp; &nbsp;
-<a href="https://www.trustpilot.com/review/usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/20-trustpilot.png" width="110" alt="Trustpilot"></a>
+<a href="https://www.trustpilot.com/review/usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/20-trustpilot.png" width="100" alt="Trustpilot"></a>
 </p>
 
 ---
