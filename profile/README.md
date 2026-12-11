@@ -18,48 +18,56 @@
 ---
 
 <h2 align="center">Our Global Digital Presence</h2>
-
+<p align="center"><strong>20 Digital Platforms</strong></p>
 <div align="center">
 
-<img src="https://img.shields.io/badge/Digital_Platforms-20-7952B3?style=for-the-badge" alt="20 Digital Platforms">
-
 <h3>Social Media & Video</h3>
-<p>
-<a href="https://www.linkedin.com/company/usy-tech/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.facebook.com/USYTech"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook"></a>
-<a href="https://www.youtube.com/@USYTech"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
-<a href="https://www.instagram.com/usytech.software/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
-<a href="https://x.com/USYTech"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"></a>
-<a href="https://www.reddit.com/user/USYTech/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white" alt="Reddit"></a>
-</p>
+<table align="center">
+<tr>
+<td align="center" width="150"><a href="https://www.linkedin.com/company/usy-tech/"><img src="https://www.google.com/s2/favicons?domain=www.linkedin.com&amp;sz=128" width="44" height="44" alt="LinkedIn logo"><br>LinkedIn</a></td>
+<td align="center" width="150"><a href="https://www.facebook.com/USYTech"><img src="https://www.google.com/s2/favicons?domain=www.facebook.com&amp;sz=128" width="44" height="44" alt="Facebook logo"><br>Facebook</a></td>
+<td align="center" width="150"><a href="https://www.youtube.com/@USYTech"><img src="https://www.google.com/s2/favicons?domain=www.youtube.com&amp;sz=128" width="44" height="44" alt="YouTube logo"><br>YouTube</a></td>
+</tr>
+<tr>
+<td align="center" width="150"><a href="https://www.instagram.com/usytech.software/"><img src="https://www.google.com/s2/favicons?domain=www.instagram.com&amp;sz=128" width="44" height="44" alt="Instagram logo"><br>Instagram</a></td>
+<td align="center" width="150"><a href="https://x.com/USYTech"><img src="https://www.google.com/s2/favicons?domain=x.com&amp;sz=128" width="44" height="44" alt="X logo"><br>X</a></td>
+<td align="center" width="150"><a href="https://www.reddit.com/user/USYTech/"><img src="https://www.google.com/s2/favicons?domain=www.reddit.com&amp;sz=128" width="44" height="44" alt="Reddit logo"><br>Reddit</a></td>
+</tr>
+</table>
 
 <h3>Technology Directories</h3>
-<p>
-<a href="https://clutch.co/profile/usytech"><img src="https://img.shields.io/badge/Clutch-17313B?style=for-the-badge" alt="Clutch"></a>
-<a href="https://techbehemoths.com/company/usytech"><img src="https://img.shields.io/badge/TechBehemoths-7952B3?style=for-the-badge" alt="TechBehemoths"></a>
-<a href="https://www.goodfirms.co/company/usytech"><img src="https://img.shields.io/badge/GoodFirms-2463EB?style=for-the-badge" alt="GoodFirms"></a>
-<a href="https://www.designrush.com/agency/profile/usytech"><img src="https://img.shields.io/badge/DesignRush-233DFF?style=for-the-badge" alt="DesignRush"></a>
-</p>
-<p>
-<a href="https://techreviewer.co/companies/usytech"><img src="https://img.shields.io/badge/TechReviewer-7952B3?style=for-the-badge" alt="TechReviewer"></a>
-<a href="https://www.sortlist.com/agency/usytech"><img src="https://img.shields.io/badge/Sortlist-146EF5?style=for-the-badge" alt="Sortlist"></a>
-<a href="https://themanifest.com/company/usytech"><img src="https://img.shields.io/badge/The_Manifest-17313B?style=for-the-badge" alt="The Manifest"></a>
-<a href="https://www.g2.com/products/usytech/reviews"><img src="https://img.shields.io/badge/G2-FF492C?style=for-the-badge&amp;logo=g2&amp;logoColor=white" alt="G2"></a>
-</p>
+<table align="center">
+<tr>
+<td align="center" width="150"><a href="https://clutch.co/profile/usytech"><img src="https://www.google.com/s2/favicons?domain=clutch.co&amp;sz=128" width="44" height="44" alt="Clutch logo"><br>Clutch</a></td>
+<td align="center" width="150"><a href="https://techbehemoths.com/company/usytech"><img src="https://www.google.com/s2/favicons?domain=techbehemoths.com&amp;sz=128" width="44" height="44" alt="TechBehemoths logo"><br>TechBehemoths</a></td>
+<td align="center" width="150"><a href="https://www.goodfirms.co/company/usytech"><img src="https://www.google.com/s2/favicons?domain=www.goodfirms.co&amp;sz=128" width="44" height="44" alt="GoodFirms logo"><br>GoodFirms</a></td>
+<td align="center" width="150"><a href="https://www.designrush.com/agency/profile/usytech"><img src="https://www.google.com/s2/favicons?domain=www.designrush.com&amp;sz=128" width="44" height="44" alt="DesignRush logo"><br>DesignRush</a></td>
+</tr>
+<tr>
+<td align="center" width="150"><a href="https://techreviewer.co/companies/usytech"><img src="https://www.google.com/s2/favicons?domain=techreviewer.co&amp;sz=128" width="44" height="44" alt="TechReviewer logo"><br>TechReviewer</a></td>
+<td align="center" width="150"><a href="https://www.sortlist.com/agency/usytech"><img src="https://www.google.com/s2/favicons?domain=www.sortlist.com&amp;sz=128" width="44" height="44" alt="Sortlist logo"><br>Sortlist</a></td>
+<td align="center" width="150"><a href="https://themanifest.com/company/usytech"><img src="https://www.google.com/s2/favicons?domain=themanifest.com&amp;sz=128" width="44" height="44" alt="The Manifest logo"><br>The Manifest</a></td>
+<td align="center" width="150"><a href="https://www.g2.com/products/usytech/reviews"><img src="https://www.google.com/s2/favicons?domain=www.g2.com&amp;sz=128" width="44" height="44" alt="G2 logo"><br>G2</a></td>
+</tr>
+</table>
 
 <h3>Design, Portfolio & Development</h3>
-<p>
-<a href="https://www.behance.net/usytech-software"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&amp;logo=behance&amp;logoColor=white" alt="Behance"></a>
-<a href="https://dribbble.com/usytech-software"><img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&amp;logo=dribbble&amp;logoColor=white" alt="Dribbble"></a>
-<a href="https://github.com/usytech-technologies"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
-</p>
+<table align="center">
+<tr>
+<td align="center" width="150"><a href="https://www.behance.net/usytech-software"><img src="https://www.google.com/s2/favicons?domain=www.behance.net&amp;sz=128" width="44" height="44" alt="Behance logo"><br>Behance</a></td>
+<td align="center" width="150"><a href="https://dribbble.com/usytech-software"><img src="https://www.google.com/s2/favicons?domain=dribbble.com&amp;sz=128" width="44" height="44" alt="Dribbble logo"><br>Dribbble</a></td>
+<td align="center" width="150"><a href="https://github.com/usytech-technologies"><img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=128" width="44" height="44" alt="GitHub logo"><br>GitHub</a></td>
+</tr>
+</table>
 
 <h3>Corporate Profiles & Reviews</h3>
-<p>
-<a href="https://www.crunchbase.com/organization/usy-tech"><img src="https://img.shields.io/badge/Crunchbase-0288D1?style=for-the-badge&amp;logo=crunchbase&amp;logoColor=white" alt="Crunchbase"></a>
-<a href="https://theorg.com/org/usy-tech"><img src="https://img.shields.io/badge/The_Org-181717?style=for-the-badge" alt="The Org"></a>
-<a href="https://www.trustpilot.com/review/usytech.com"><img src="https://img.shields.io/badge/Trustpilot-00875A?style=for-the-badge&amp;logo=trustpilot&amp;logoColor=white" alt="Trustpilot"></a>
-</p>
+<table align="center">
+<tr>
+<td align="center" width="150"><a href="https://www.crunchbase.com/organization/usy-tech"><img src="https://www.google.com/s2/favicons?domain=www.crunchbase.com&amp;sz=128" width="44" height="44" alt="Crunchbase logo"><br>Crunchbase</a></td>
+<td align="center" width="150"><a href="https://theorg.com/org/usy-tech"><img src="https://www.google.com/s2/favicons?domain=theorg.com&amp;sz=128" width="44" height="44" alt="The Org logo"><br>The Org</a></td>
+<td align="center" width="150"><a href="https://www.trustpilot.com/review/usytech.com"><img src="https://www.google.com/s2/favicons?domain=www.trustpilot.com&amp;sz=128" width="44" height="44" alt="Trustpilot logo"><br>Trustpilot</a></td>
+</tr>
+</table>
 
 </div>
 
