@@ -92,13 +92,9 @@ From product discovery and design to software engineering and continuous support
 
 <h2 align="center">USYTech in Numbers</h2>
 
-<div align="center">
-
-| Established | Projects Delivered | Industries Served | Global Offices | In-House Products |
-| :---: | :---: | :---: | :---: | :---: |
-| 2012 | 47+ | 10+ | 3 | 7 |
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/21-established.png" width="18%" alt="Established 2012"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/22-projects.png" width="18%" alt="47+ Projects Delivered"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/23-industries.png" width="18%" alt="10+ Industries Served"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/24-offices.png" width="18%" alt="3 Global Offices"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/25-products.png" width="18%" alt="7 In-House Products">
+</p>
 
 ---
 
