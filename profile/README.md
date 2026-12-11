@@ -8,10 +8,13 @@
 
 <p>United States &nbsp; | &nbsp; United Kingdom &nbsp; | &nbsp; Egypt</p>
 
-<a href="https://usytech.com"><img src="https://img.shields.io/badge/Official_Website-7952B3?style=for-the-badge" alt="Official Website"></a>
-<a href="#usytech-business-portfolio-2027"><img src="https://img.shields.io/badge/Our_Portfolio-6042A6?style=for-the-badge" alt="Our Portfolio"></a>
-<a href="#our-proprietary-software-products"><img src="https://img.shields.io/badge/Our_Products-087EA4?style=for-the-badge" alt="Our Products"></a>
-<a href="#connect-with-usytech"><img src="https://img.shields.io/badge/Contact_Us-7952B3?style=for-the-badge" alt="Contact Us"></a>
+<a href="https://usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-website.svg" width="156" alt="Website"></a>
+&nbsp;
+<a href="#usytech-business-portfolio-2027"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-portfolio.svg" width="156" alt="Portfolio"></a>
+&nbsp;
+<a href="#our-proprietary-software-products"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-products.svg" width="156" alt="Products"></a>
+&nbsp;
+<a href="#connect-with-usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-contact.svg" width="156" alt="Contact Us"></a>
 
 </div>
 
