@@ -57,7 +57,7 @@ With over 30 years of experience in software delivery, Peter has led engineering
 </table>
 <hr>
 <table>
-<tr><td valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/stanford.png" width="32" height="32" align="middle" alt="Stanford University seal"> &nbsp; <strong>Stanford University</strong></td></tr>
+<tr><td valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/stanford.png" width="32" height="32" align="middle" alt="Stanford University seal"></td><td valign="middle"><strong>Stanford University</strong></td></tr>
 </table>
 </td>
 </tr>
