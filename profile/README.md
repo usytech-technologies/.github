@@ -207,20 +207,19 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ---
 
-## Our Engineering Capabilities
+<h2 align="center">Our Engineering Capabilities</h2>
 
-- Custom Software Development
-- End-to-End Product Engineering
-- Artificial Intelligence & Machine Learning
-- Generative AI & Agentic Systems
-- Web & Mobile Application Development
-- UX/UI Design
-- Enterprise Solutions — ERP, CRM & BI
-- Digital Transformation & Platform Modernization
-- Cloud Architecture, DevOps & Security
-- Quality Assurance & Software Testing
-- API Development & System Integrations
-- Long-Term Engineering Support
+<p align="center">
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/26-custom-software.png" width="23%" alt="Custom Software Development"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/27-product-engineering.png" width="23%" alt="End-to-End Product Engineering"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/28-ai-machine-learning.png" width="23%" alt="Artificial Intelligence &amp; Machine Learning"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/29-generative-ai.png" width="23%" alt="Generative AI &amp; Agentic Systems">
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/30-web-mobile.png" width="23%" alt="Web &amp; Mobile Application Development"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/31-ux-ui.png" width="23%" alt="UX/UI Design"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/32-enterprise.png" width="23%" alt="Enterprise Solutions — ERP, CRM &amp; BI"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/33-digital-transformation.png" width="23%" alt="Digital Transformation &amp; Platform Modernization">
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/34-cloud-devops.png" width="23%" alt="Cloud Architecture, DevOps &amp; Security"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/35-quality-assurance.png" width="23%" alt="Quality Assurance &amp; Software Testing"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/36-api-integrations.png" width="23%" alt="API Development &amp; System Integrations"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/37-engineering-support.png" width="23%" alt="Long-Term Engineering Support">
+</p>
 
 ---
 
