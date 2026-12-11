@@ -2,11 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech%20Engineering%20Software%20Banner.png?v=20261211" width="100%" alt="USYTech Software Engineering Banner">
 
-<h1 align="center">USYTech Software<br><sub>Engineering Software That Scales with Your Business</sub></h1>
+<h1 align="center">USYTech Software</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;weight=600&amp;size=22&amp;duration=3500&amp;pause=1200&amp;color=9563E8&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=50&amp;lines=Global+Product+Engineering;Artificial+Intelligence+%26+Agentic+Systems;Building+Scalable+Digital+Platforms" alt="Global Product Engineering and Artificial Intelligence">
 
-<h3>Global Product Engineering &amp; AI Technology Partner Since 2012</h3>
 <p>United States &nbsp; | &nbsp; United Kingdom &nbsp; | &nbsp; Egypt</p>
 
 <a href="https://usytech.com"><img src="https://img.shields.io/badge/Official_Website-7952B3?style=for-the-badge" alt="Official Website"></a>
@@ -14,17 +13,13 @@
 <a href="#our-proprietary-software-products"><img src="https://img.shields.io/badge/Our_Products-087EA4?style=for-the-badge" alt="Our Products"></a>
 <a href="#connect-with-usytech"><img src="https://img.shields.io/badge/Contact_Us-7952B3?style=for-the-badge" alt="Contact Us"></a>
 
-<p align="center"><a href="https://usytech.com">usytech.com</a></p>
-
 </div>
 
 ---
 
-## Our Global Digital Presence
+<h2 align="center">Our Global Digital Presence</h2>
 
 <div align="center">
-
-<h3>One Company | Three Countries | Global Connections</h3>
 
 <img src="https://img.shields.io/badge/Digital_Platforms-20-7952B3?style=for-the-badge" alt="20 Digital Platforms">
 
@@ -44,6 +39,8 @@
 <a href="https://techbehemoths.com/company/usytech"><img src="https://img.shields.io/badge/TechBehemoths-7952B3?style=for-the-badge" alt="TechBehemoths"></a>
 <a href="https://www.goodfirms.co/company/usytech"><img src="https://img.shields.io/badge/GoodFirms-2463EB?style=for-the-badge" alt="GoodFirms"></a>
 <a href="https://www.designrush.com/agency/profile/usytech"><img src="https://img.shields.io/badge/DesignRush-233DFF?style=for-the-badge" alt="DesignRush"></a>
+</p>
+<p>
 <a href="https://techreviewer.co/companies/usytech"><img src="https://img.shields.io/badge/TechReviewer-7952B3?style=for-the-badge" alt="TechReviewer"></a>
 <a href="https://www.sortlist.com/agency/usytech"><img src="https://img.shields.io/badge/Sortlist-146EF5?style=for-the-badge" alt="Sortlist"></a>
 <a href="https://themanifest.com/company/usytech"><img src="https://img.shields.io/badge/The_Manifest-17313B?style=for-the-badge" alt="The Manifest"></a>
@@ -69,8 +66,6 @@
 ---
 
 ## About USYTech
-
-USYTech is a global product engineering and AI technology partner, building, modernizing, and operating scalable digital platforms since 2012
 
 With offices in the United States, United Kingdom, and Egypt, we partner with startups, growing businesses, and enterprises worldwide to transform complex business challenges into reliable, scalable, and intelligent digital solutions
 
@@ -265,14 +260,12 @@ With offices across the United States, United Kingdom, and Egypt, we support cli
 
 We believe in building lasting engineering partnerships, not simply delivering projects
 
-From business discovery and product design to software engineering, deployment, and continuous support, we work as an extension of our clients' teams
-
 ---
 
 ## Connect With USYTech
 
 <p align="center">
-Explore our official websites, social media channels, technology directories, professional portfolios, and global business profiles
+Explore our official websites and contact our engineering teams
 </p>
 
 <h3 align="center">Official Websites</h3>
@@ -288,98 +281,6 @@ Explore our official websites, social media channels, technology directories, pr
 
 <p align="center">
   <a href="https://usytech.com/work/">Explore Our Work</a>
-</p>
-
----
-
-<h3 align="center">Social Media</h3>
-
-<p align="center">
-  <a href="https://www.linkedin.com/company/usy-tech/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://www.facebook.com/USYTech">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
-  </a>
-  <a href="https://www.instagram.com/usytech.software/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://x.com/USYTech">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
-  <a href="https://www.youtube.com/@USYTech">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-  </a>
-  <a href="https://www.reddit.com/user/USYTech/"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white" alt="Reddit"></a>
-</p>
-
----
-
-<h3 align="center">Software Engineering & Technology Directories</h3>
-
-<p align="center">
-  <a href="https://clutch.co/profile/usytech">
-    <img src="https://img.shields.io/badge/Clutch-7952B3?style=for-the-badge" alt="Clutch">
-  </a>
-  <a href="https://techbehemoths.com/company/usytech">
-    <img src="https://img.shields.io/badge/TechBehemoths-7952B3?style=for-the-badge" alt="TechBehemoths">
-  </a>
-  <a href="https://www.goodfirms.co/company/usytech">
-    <img src="https://img.shields.io/badge/GoodFirms-7952B3?style=for-the-badge" alt="GoodFirms">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.designrush.com/agency/profile/usytech">
-    <img src="https://img.shields.io/badge/DesignRush-7952B3?style=for-the-badge" alt="DesignRush">
-  </a>
-  <a href="https://techreviewer.co/companies/usytech">
-    <img src="https://img.shields.io/badge/TechReviewer-7952B3?style=for-the-badge" alt="TechReviewer">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.sortlist.com/agency/usytech">
-    <img src="https://img.shields.io/badge/Sortlist-7952B3?style=for-the-badge" alt="Sortlist">
-  </a>
-  <a href="https://themanifest.com/company/usytech">
-    <img src="https://img.shields.io/badge/The_Manifest-7952B3?style=for-the-badge" alt="The Manifest">
-  </a>
-  <a href="https://www.g2.com/products/usytech/reviews">
-    <img src="https://img.shields.io/badge/G2-7952B3?style=for-the-badge" alt="G2">
-  </a>
-</p>
-
----
-
-<h3 align="center">Design, Portfolio & Development</h3>
-
-<p align="center">
-  <a href="https://www.behance.net/usytech-software">
-    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance">
-  </a>
-  <a href="https://dribbble.com/usytech-software">
-    <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble">
-  </a>
-  <a href="https://github.com/usytech-technologies">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
-
----
-
-<h3 align="center">Business Profiles & Reviews</h3>
-
-<p align="center">
-  <a href="https://www.crunchbase.com/organization/usy-tech">
-    <img src="https://img.shields.io/badge/Crunchbase-0288D1?style=for-the-badge" alt="Crunchbase">
-  </a>
-  <a href="https://theorg.com/org/usy-tech">
-    <img src="https://img.shields.io/badge/The_Org-181717?style=for-the-badge" alt="The Org">
-  </a>
-  <a href="https://www.trustpilot.com/review/usytech.com">
-    <img src="https://img.shields.io/badge/Trustpilot-00B67A?style=for-the-badge&logo=trustpilot&logoColor=white" alt="Trustpilot">
-  </a>
 </p>
 
 ---
