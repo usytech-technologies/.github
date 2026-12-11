@@ -12,7 +12,7 @@ Global Product Engineering & AI Technology Partner Since 2012
 </p>
 
 <p align="center">
-USA · UK · EGYPT
+UNITED STATES · UNITED KINGDOM · EGYPT
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@ USA · UK · EGYPT
 
 USYTech is a global product engineering and AI technology partner, building, modernizing, and operating scalable digital platforms since 2012.
 
-With offices in the USA, UK, and Egypt, we partner with startups, growing businesses, and enterprises worldwide to transform complex business challenges into reliable, scalable, and intelligent digital solutions.
+With offices in the United States, United Kingdom, and Egypt, we partner with startups, growing businesses, and enterprises worldwide to transform complex business challenges into reliable, scalable, and intelligent digital solutions.
 
 From business discovery and product design to software engineering, deployment, and continuous support, we work as an extension of our clients' teams.
 
@@ -208,11 +208,15 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ---
 
-## Global Presence
+## Our Global Offices
 
-- United States — California
-- United Kingdom
-- Egypt — Cairo
+With offices across the United States, United Kingdom, and Egypt, we support clients and engineering partnerships worldwide.
+
+| Office | Location |
+| --- | --- |
+| United States Office | Santa Clarita, California, United States |
+| United Kingdom Office | Coventry, West Midlands, United Kingdom |
+| Egypt Office | Heliopolis, Cairo, Egypt |
 
 ---
 
@@ -260,7 +264,7 @@ From business discovery and product design to software engineering, deployment, 
 <h3 align="center">Your Vision. Our Engineering. One Team.</h3>
 
 <p align="center">
-USA · UK · EGYPT
+UNITED STATES · UNITED KINGDOM · EGYPT
 </p>
 
 <p align="center">
