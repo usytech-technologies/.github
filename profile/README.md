@@ -37,13 +37,19 @@ From product discovery and design to software engineering and continuous support
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/peter-lomenzo.png" width="220" alt="Peter Lomenzo">
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/peter-lomenzo.png" width="220" alt="Peter Lomenzo"><br>
+<strong>Peter Lomenzo</strong><br>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-ceo.svg" width="190" alt="Chief Executive Officer"><br>
+<sub>USYTech &amp; Rover Engineering</sub>
 </td>
 <td valign="middle">
-<h2>Peter Lomenzo</h2>
-<strong>Chief Executive Officer · USYTech &amp; Rover Engineering</strong><br>
-Stanford University<br><br>
+<h3>Executive Leadership &amp; Experience</h3>
 With over 30 years of experience in software delivery and technology leadership, Peter has led engineering at Amazon and IMDb, delivered multi-million-dollar Fortune 500 programs at Accenture and managed software development at Citi
+<br><br>
+<strong>Professional Experience</strong><br><br>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/amazon.png" width="95" alt="Amazon"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/imdb.png" width="65" alt="IMDb"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/accenture.png" width="105" alt="Accenture"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/citi.png" width="95" alt="Citibank">
+<hr>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/stanford.png" width="42" align="middle" alt="Stanford University seal"> &nbsp; <strong>Stanford University</strong>
 </td>
 </tr>
 </table>
