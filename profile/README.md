@@ -375,7 +375,7 @@ An AI-powered engineering intelligence platform that transforms project delivery
 <br><br>
 <strong>United States</strong>
 <br>
-<sub>California</sub>
+<strong>California</strong>
 <br><br>
 </td>
 <td align="center" width="260">
@@ -384,7 +384,7 @@ An AI-powered engineering intelligence platform that transforms project delivery
 <br><br>
 <strong>United Kingdom</strong>
 <br>
-<sub>West Midlands</sub>
+<strong>West Midlands</strong>
 <br><br>
 </td>
 <td align="center" width="260">
@@ -393,7 +393,7 @@ An AI-powered engineering intelligence platform that transforms project delivery
 <br><br>
 <strong>Egypt</strong>
 <br>
-<sub>Cairo</sub>
+<strong>Cairo</strong>
 <br><br>
 </td>
 </tr>
