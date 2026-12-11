@@ -345,21 +345,14 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ---
 
-## Business Portfolio & Industry Expertise
+<h2 align="center">Business Portfolio &amp; Industry Expertise</h2>
 
-| Engineering Portfolio | Focus Area |
-| --- | --- |
-| Digital Health & Patient Access | Healthcare Technology |
-| Clinical Research, Interoperability & AI | Clinical Research |
-| Applied AI & Agentic Systems | Artificial Intelligence |
-| Native Cross-Platform & White-Label Mobile | Mobile Engineering |
-| EagleRider — Digital Transformation | Travel & Mobility |
-| EagleRider — Enterprise Operations & Finance | Enterprise Engineering |
-| Digital Commerce & Financial Integrations | Commerce & Payments |
-| Enterprise Platforms, Data & BI | Business Intelligence |
-| Education, Media & Digital Experiences | Digital Platforms |
-| Connected Restaurant Technology | Restaurant Technology |
-| Cloud, DevOps, Security & Reliability | Cloud Engineering |
+<div align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/73-healthcare.png" width="49%" alt="Healthcare Technology"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/74-clinical-research.png" width="49%" alt="Clinical Research"><br>
+  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/75-artificial-intelligence.png" width="32.6%" alt="Artificial Intelligence"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/76-mobile-engineering.png" width="32.3%" alt="Mobile Engineering"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/77-commerce-payments.png" width="32.4%" alt="Commerce &amp; Payments"><br>
+  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/78-eaglerider.png" width="99%" alt="EagleRider — Digital Transformation"><br>
+  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/79-enterprise-engineering.png" width="25.2%" alt="Enterprise Engineering"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/80-business-intelligence.png" width="23.5%" alt="Business Intelligence"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/81-digital-platforms.png" width="23.6%" alt="Digital Platforms"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/82-cloud-engineering.png" width="24.8%" alt="Cloud Engineering"><br>
+</div>
 
 <p align="center">
   <a href="https://github.com/usytech-technologies/business-portfolio#readme">
