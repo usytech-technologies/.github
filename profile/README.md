@@ -223,18 +223,125 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ---
 
-## Technology Stack
+<h2 align="center">Technology Stack</h2>
 
-| Category | Technologies |
-| --- | --- |
-| Frontend | React, Next.js, Angular, TypeScript |
-| Backend | Ruby on Rails, Node.js, NestJS, Python, FastAPI, Elixir, Phoenix, Go |
-| Mobile | React Native, Expo, SwiftUI |
-| AI & ML | OpenAI, Claude, Gemini, Amazon Bedrock, LangChain |
-| Cloud | AWS, Microsoft Azure, Google Cloud |
-| Databases | PostgreSQL, MySQL, MongoDB, Redis, DynamoDB |
-| Search & Vector | Elasticsearch, OpenSearch, Milvus |
-| DevOps | Docker, Terraform, CircleCI, Fastlane |
+<h3 align="center">Frontend</h3>
+
+<p align="center">
+<a href="https://react.dev"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/38-react.png" width="110" alt="React"></a>
+&nbsp;
+<a href="https://nextjs.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/39-next-js.png" width="110" alt="Next.js"></a>
+&nbsp;
+<a href="https://angular.dev"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/40-angular.png" width="110" alt="Angular"></a>
+&nbsp;
+<a href="https://typescriptlang.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/41-typescript.png" width="110" alt="TypeScript"></a>
+</p>
+
+---
+
+<h3 align="center">Backend</h3>
+
+<p align="center">
+<a href="https://rubyonrails.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/42-ruby-on-rails.png" width="110" alt="Ruby on Rails"></a>
+&nbsp;
+<a href="https://nodejs.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/43-node-js.png" width="110" alt="Node.js"></a>
+&nbsp;
+<a href="https://nestjs.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/44-nestjs.png" width="110" alt="NestJS"></a>
+&nbsp;
+<a href="https://python.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/45-python.png" width="110" alt="Python"></a>
+</p>
+
+<p align="center">
+<a href="https://fastapi.tiangolo.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/46-fastapi.png" width="110" alt="FastAPI"></a>
+&nbsp;
+<a href="https://elixir-lang.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/47-elixir.png" width="110" alt="Elixir"></a>
+&nbsp;
+<a href="https://phoenixframework.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/48-phoenix.png" width="110" alt="Phoenix"></a>
+&nbsp;
+<a href="https://go.dev"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/49-go.png" width="110" alt="Go"></a>
+</p>
+
+---
+
+<h3 align="center">Mobile</h3>
+
+<p align="center">
+<a href="https://reactnative.dev"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/50-react-native.png" width="110" alt="React Native"></a>
+&nbsp;
+<a href="https://expo.dev"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/51-expo.png" width="110" alt="Expo"></a>
+&nbsp;
+<a href="https://developer.apple.com/xcode/swiftui/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/52-swiftui.png" width="110" alt="SwiftUI"></a>
+</p>
+
+---
+
+<h3 align="center">AI &amp; ML</h3>
+
+<p align="center">
+<a href="https://openai.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/53-openai.png" width="110" alt="OpenAI"></a>
+&nbsp;
+<a href="https://claude.ai"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/54-claude.png" width="110" alt="Claude"></a>
+&nbsp;
+<a href="https://gemini.google.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/55-gemini.png" width="110" alt="Gemini"></a>
+&nbsp;
+<a href="https://aws.amazon.com/bedrock/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/56-amazon-bedrock.png" width="110" alt="Amazon Bedrock"></a>
+&nbsp;
+<a href="https://langchain.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/57-langchain.png" width="110" alt="LangChain"></a>
+</p>
+
+---
+
+<h3 align="center">Cloud</h3>
+
+<p align="center">
+<a href="https://aws.amazon.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/58-aws.png" width="110" alt="AWS"></a>
+&nbsp;
+<a href="https://azure.microsoft.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/59-microsoft-azure.png" width="110" alt="Microsoft Azure"></a>
+&nbsp;
+<a href="https://cloud.google.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/60-google-cloud.png" width="110" alt="Google Cloud"></a>
+</p>
+
+---
+
+<h3 align="center">Databases</h3>
+
+<p align="center">
+<a href="https://postgresql.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/61-postgresql.png" width="110" alt="PostgreSQL"></a>
+&nbsp;
+<a href="https://mysql.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/62-mysql.png" width="110" alt="MySQL"></a>
+&nbsp;
+<a href="https://mongodb.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/63-mongodb.png" width="110" alt="MongoDB"></a>
+&nbsp;
+<a href="https://redis.io"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/64-redis.png" width="110" alt="Redis"></a>
+&nbsp;
+<a href="https://aws.amazon.com/dynamodb/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/65-dynamodb.png" width="110" alt="DynamoDB"></a>
+</p>
+
+---
+
+<h3 align="center">Search &amp; Vector</h3>
+
+<p align="center">
+<a href="https://elastic.co/elasticsearch/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/66-elasticsearch.png" width="110" alt="Elasticsearch"></a>
+&nbsp;
+<a href="https://opensearch.org"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/67-opensearch.png" width="110" alt="OpenSearch"></a>
+&nbsp;
+<a href="https://milvus.io"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/68-milvus.png" width="110" alt="Milvus"></a>
+</p>
+
+---
+
+<h3 align="center">DevOps</h3>
+
+<p align="center">
+<a href="https://docker.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/69-docker.png" width="110" alt="Docker"></a>
+&nbsp;
+<a href="https://developer.hashicorp.com/terraform"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/70-terraform.png" width="110" alt="Terraform"></a>
+&nbsp;
+<a href="https://circleci.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/71-circleci.png" width="110" alt="CircleCI"></a>
+&nbsp;
+<a href="https://fastlane.tools"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/72-fastlane.png" width="110" alt="Fastlane"></a>
+</p>
 
 ---
 
