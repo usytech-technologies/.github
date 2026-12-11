@@ -38,18 +38,25 @@ From product discovery and design to software engineering and continuous support
 <tr>
 <td width="30%" align="center" valign="middle">
 <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/peter-lomenzo.png" width="220" alt="Peter Lomenzo"><br>
-<strong>Peter Lomenzo</strong><br>
-<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-ceo.svg" width="190" alt="Chief Executive Officer"><br>
+<h3>Peter Lomenzo</h3>
+<strong>Chief Executive Officer</strong><br>
 <sub>USYTech &amp; Rover Engineering</sub>
 </td>
 <td valign="middle">
 <h3>Executive Leadership &amp; Experience</h3>
 With over 30 years of experience in software delivery, Peter has led engineering at Amazon and IMDb, delivered multi-million-dollar Fortune 500 programs at Accenture and managed software development at Citi. Today, he leads USYTech and Rover Engineering
 <br><br>
-<strong>Professional Experience</strong><br><br>
-<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/amazon.png" width="95" alt="Amazon"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/imdb.png" width="65" alt="IMDb"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/accenture.png" width="105" alt="Accenture"> &nbsp; <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/citi.png" width="95" alt="Citibank">
+<strong>Professional Experience</strong><br>
+<table>
+<tr>
+<td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/amazon.png" width="65" alt="Amazon"></td>
+<td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/imdb.png" width="45" alt="IMDb"></td>
+<td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/accenture.png" width="72" alt="Accenture"></td>
+<td width="105" height="48" align="center" valign="middle"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/citi.png" width="65" alt="Citibank"></td>
+</tr>
+</table>
 <hr>
-<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/stanford.png" width="42" align="middle" alt="Stanford University seal"> &nbsp; <strong>Stanford University</strong>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/stanford.png" width="32" align="middle" alt="Stanford University seal"> &nbsp; <strong>Stanford University</strong>
 </td>
 </tr>
 </table>
