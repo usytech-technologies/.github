@@ -40,7 +40,7 @@ From product discovery and design to software engineering and continuous support
 <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/peter-lomenzo.png" width="220" alt="Peter Lomenzo">
 </td>
 <td valign="middle">
-<h3>Peter Lomenzo</h3>
+<h2>Peter Lomenzo</h2>
 <strong>Chief Executive Officer · USYTech &amp; Rover Engineering</strong><br>
 Stanford University<br><br>
 With over 30 years of experience in software delivery and technology leadership, Peter has led engineering at Amazon and IMDb, delivered multi-million-dollar Fortune 500 programs at Accenture and managed software development at Citi
@@ -50,9 +50,9 @@ With over 30 years of experience in software delivery and technology leadership,
 
 <table align="center">
 <tr>
-<td align="center" width="260"><h3>30+</h3>Years of Experience</td>
-<td align="center" width="260"><h3>100+</h3>Team Members Led</td>
-<td align="center" width="260"><h3>$10M+</h3>Annual Delivery Ownership</td>
+<td align="center" width="260"><br><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-experience.svg" width="112" alt="30+"><br><br>Years of Experience</td>
+<td align="center" width="260"><br><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-team.svg" width="112" alt="100+"><br><br>Team Members Led</td>
+<td align="center" width="260"><br><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/leadership-delivery.svg" width="112" alt="$10M+"><br><br>Annual Delivery Ownership</td>
 </tr>
 </table>
 
