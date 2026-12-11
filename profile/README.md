@@ -1,35 +1,33 @@
+<div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech%20Engineering%20Software%20Banner.png" alt="USYTech Software Engineering Banner" width="100%">
-</p>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech%20Engineering%20Software%20Banner.png?v=20261211" width="100%" alt="USYTech Software Engineering Banner">
 
-<h1 align="center">USYTech Software</h1>
+<h1>USYTech Software</h1>
+<h2>Engineering Software That Scales with Your Business</h2>
 
-<h3 align="center">Engineering Software That Scales with Your Business.</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;weight=600&amp;size=22&amp;duration=3500&amp;pause=1200&amp;color=9563E8&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=50&amp;lines=Global+Product+Engineering;Artificial+Intelligence+%26+Agentic+Systems;Building+Scalable+Digital+Platforms" alt="Global Product Engineering and Artificial Intelligence">
 
-<p align="center">
-Global Product Engineering & AI Technology Partner Since 2012
-</p>
+<h3>Global Product Engineering &amp; AI Technology Partner Since 2012</h3>
+<p>United States &nbsp; | &nbsp; United Kingdom &nbsp; | &nbsp; Egypt</p>
 
-<p align="center">
-UNITED STATES · UNITED KINGDOM · EGYPT
-</p>
+<a href="https://usytech.com"><img src="https://img.shields.io/badge/Official_Website-7952B3?style=for-the-badge" alt="Official Website"></a>
+<a href="#usytech-business-portfolio-2027"><img src="https://img.shields.io/badge/Our_Portfolio-6042A6?style=for-the-badge" alt="Our Portfolio"></a>
+<a href="#our-proprietary-software-products"><img src="https://img.shields.io/badge/Our_Products-087EA4?style=for-the-badge" alt="Our Products"></a>
+<a href="#connect-with-usytech"><img src="https://img.shields.io/badge/Contact_Us-7952B3?style=for-the-badge" alt="Contact Us"></a>
 
-<p align="center">
-  <a href="https://usytech.com">USYTech Software</a> |
-  <a href="https://roverengineering.co.uk/">Rover Engineering</a> |
-  <a href="#connect-with-usytech">Connect With Us</a>
-</p>
+<p><a href="https://roverengineering.co.uk/">USYTech Software &amp; Rover Engineering</a></p>
+
+</div>
 
 ---
 
 ## About USYTech
 
-USYTech is a global product engineering and AI technology partner, building, modernizing, and operating scalable digital platforms since 2012.
+USYTech is a global product engineering and AI technology partner, building, modernizing, and operating scalable digital platforms since 2012
 
-With offices in the United States, United Kingdom, and Egypt, we partner with startups, growing businesses, and enterprises worldwide to transform complex business challenges into reliable, scalable, and intelligent digital solutions.
+With offices in the United States, United Kingdom, and Egypt, we partner with startups, growing businesses, and enterprises worldwide to transform complex business challenges into reliable, scalable, and intelligent digital solutions
 
-From business discovery and product design to software engineering, deployment, and continuous support, we work as an extension of our clients' teams.
+From business discovery and product design to software engineering, deployment, and continuous support, we work as an extension of our clients' teams
 
 ## Company Highlights
 
@@ -47,7 +45,7 @@ From business discovery and product design to software engineering, deployment, 
   </a>
 </p>
 
-Explore our complete business portfolio, engineering capabilities, industry expertise, digital transformation projects, and proprietary software products.
+Explore our complete business portfolio, engineering capabilities, industry expertise, digital transformation projects, and proprietary software products
 
 <p align="center">
   <a href="https://github.com/usytech-technologies/business-portfolio/blob/main/USYTech%20Business%20Portfolio%202027.pdf">
@@ -68,7 +66,7 @@ Explore our complete business portfolio, engineering capabilities, industry expe
 
 ## Our Proprietary Software Products
 
-Seven in-house software products developed by USYTech and Rover Engineering, demonstrating our expertise in artificial intelligence, mobile applications, automation, and digital product engineering.
+Seven in-house software products developed by USYTech and Rover Engineering, demonstrating our expertise in artificial intelligence, mobile applications, automation, and digital product engineering
 
 ### 01. Too Many Tomatoes
 
@@ -78,7 +76,7 @@ Seven in-house software products developed by USYTech and Rover Engineering, dem
   </a>
 </p>
 
-An AI-powered gardening journal that combines plant image analysis with digital garden tracking, helping users document plant growth and manage their gardening activities.
+An AI-powered gardening journal that combines plant image analysis with digital garden tracking, helping users document plant growth and manage their gardening activities
 
 [Explore Too Many Tomatoes](https://roverengineering.co.uk/too-many-tomatoes/)
 
@@ -92,7 +90,7 @@ An AI-powered gardening journal that combines plant image analysis with digital 
   </a>
 </p>
 
-A mobile flock management and lambing tracking application designed to help farmers organize livestock records and simplify everyday farm management.
+A mobile flock management and lambing tracking application designed to help farmers organize livestock records and simplify everyday farm management
 
 [Explore Sheep](https://roverengineering.co.uk/sheep/)
 
@@ -104,7 +102,7 @@ A mobile flock management and lambing tracking application designed to help farm
   <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Kitchen%20Sink_%20Sun%20Tracking%20%26%20Carbon%20Awareness.png" width="100%" alt="Kitchen Sink">
 </p>
 
-An intelligent mobile application combining sun tracking, location-based mapping, golden-hour insights, and AI-powered carbon logging.
+An intelligent mobile application combining sun tracking, location-based mapping, golden-hour insights, and AI-powered carbon logging
 
 ---
 
@@ -114,7 +112,7 @@ An intelligent mobile application combining sun tracking, location-based mapping
   <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Nexus%20AI%20Testing%20Platform%20Poster.png" width="100%" alt="Nexus">
 </p>
 
-An AI-powered software testing platform that combines natural-language test instructions, intelligent automation, and human-in-the-loop workflows to support quality assurance.
+An AI-powered software testing platform that combines natural-language test instructions, intelligent automation, and human-in-the-loop workflows to support quality assurance
 
 ---
 
@@ -124,7 +122,7 @@ An AI-powered software testing platform that combines natural-language test inst
   <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Neon%20Calendar%20Sync%20Dashboard.png" width="100%" alt="Calendar Sync">
 </p>
 
-A rule-based calendar synchronization solution designed to automate scheduling coordination and synchronize events across multiple calendars.
+A rule-based calendar synchronization solution designed to automate scheduling coordination and synchronize events across multiple calendars
 
 ---
 
@@ -134,7 +132,7 @@ A rule-based calendar synchronization solution designed to automate scheduling c
   <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Rover%20Planet%20Sustainable%20Lifestyle%20Showcase.png" width="100%" alt="Rover Planet">
 </p>
 
-A sustainable lifestyle mobile platform delivering curated environmental content and promoting awareness of sustainable everyday living.
+A sustainable lifestyle mobile platform delivering curated environmental content and promoting awareness of sustainable everyday living
 
 ---
 
@@ -144,7 +142,7 @@ A sustainable lifestyle mobile platform delivering curated environmental content
   <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Logio%20AI%20Executive%20Insights%20Showcase.png" width="100%" alt="Logio">
 </p>
 
-An AI-powered engineering intelligence platform that transforms project delivery data into executive insights, helping teams identify risks and understand delivery performance.
+An AI-powered engineering intelligence platform that transforms project delivery data into executive insights, helping teams identify risks and understand delivery performance
 
 ---
 
@@ -206,7 +204,7 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ## Our Global Offices
 
-With offices across the United States, United Kingdom, and Egypt, we support clients and engineering partnerships worldwide.
+With offices across the United States, United Kingdom, and Egypt, we support clients and engineering partnerships worldwide
 
 | Office | Location |
 | --- | --- |
@@ -218,16 +216,16 @@ With offices across the United States, United Kingdom, and Egypt, we support cli
 
 ## Let's Build Together
 
-We believe in building lasting engineering partnerships, not simply delivering projects.
+We believe in building lasting engineering partnerships, not simply delivering projects
 
-From business discovery and product design to software engineering, deployment, and continuous support, we work as an extension of our clients' teams.
+From business discovery and product design to software engineering, deployment, and continuous support, we work as an extension of our clients' teams
 
 ---
 
 ## Connect With USYTech
 
 <p align="center">
-Explore our official websites, social media channels, technology directories, professional portfolios, and global business profiles.
+Explore our official websites, social media channels, technology directories, professional portfolios, and global business profiles
 </p>
 
 <h3 align="center">Official Websites</h3>
@@ -344,7 +342,7 @@ Explore our official websites, social media channels, technology directories, pr
 <h3 align="center">Business Inquiries</h3>
 
 <p align="center">
-For business inquiries, technology partnerships, and software engineering opportunities, please contact our teams through our official email addresses.
+For business inquiries, technology partnerships, and software engineering opportunities, please contact our teams through our official email addresses
 </p>
 
 <p align="center">
@@ -357,12 +355,12 @@ For business inquiries, technology partnerships, and software engineering opport
 
 ---
 
-<h3 align="center">Your Vision. Our Engineering. One Team.</h3>
+<h3 align="center">Your Vision | Our Engineering | One Team</h3>
 
 <p align="center">
-UNITED STATES · UNITED KINGDOM · EGYPT
+United States | United Kingdom | Egypt
 </p>
 
 <p align="center">
-© USYTech Software. All rights reserved.
+© USYTech Software. All rights reserved
 </p>
