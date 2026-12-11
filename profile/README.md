@@ -402,57 +402,41 @@ Cairo
 
 ---
 
-## Let's Build Together
+<h2 align="center">Let's Build Something Extraordinary</h2>
 
-We believe in building lasting engineering partnerships, not simply delivering projects
+<p align="center">Great technology begins with great partnerships</p>
 
----
+<h3 align="center">Connect With USYTech</h3>
 
-## Connect With USYTech
-
-<p align="center">
-Explore our official websites and contact our engineering teams
-</p>
-
-<h3 align="center">Official Websites</h3>
-
-<p align="center">
-  <a href="https://usytech.com">
-    <img src="https://img.shields.io/badge/USYTech-Official_Website-7952B3?style=for-the-badge" alt="USYTech Official Website">
-  </a>
-  <a href="https://roverengineering.co.uk/">
-    <img src="https://img.shields.io/badge/Rover_Engineering-Official_Website-7952B3?style=for-the-badge" alt="Rover Engineering Official Website">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://usytech.com/work/">Explore Our Work</a>
-</p>
-
----
-
-<h3 align="center">Business Inquiries</h3>
-
-<p align="center">
-For business inquiries, technology partnerships, and software engineering opportunities, please contact our teams through our official email addresses
-</p>
-
-<p align="center">
-  <a href="mailto:contact@usytech.com">contact@usytech.com</a>
-</p>
-
-<p align="center">
-  <a href="mailto:contact-us@roverengineering.co.uk">contact-us@roverengineering.co.uk</a>
-</p>
+<div align="center">
+<table>
+<tr>
+<td align="center" width="390">
+<br>
+<h3>Rover Engineering</h3>
+<p>Innovation &amp; Product Development</p>
+<a href="https://roverengineering.co.uk/"><img src="https://img.shields.io/badge/VISIT_WEBSITE-7952B3?style=for-the-badge" alt="Visit Rover Engineering Website"></a>
+<br><br>
+<a href="mailto:contact-us@roverengineering.co.uk">contact-us@roverengineering.co.uk</a>
+<br><br>
+</td>
+<td align="center" width="390">
+<br>
+<h3>USYTech</h3>
+<p>Software &amp; Product Engineering</p>
+<a href="https://usytech.com/"><img src="https://img.shields.io/badge/VISIT_WEBSITE-7952B3?style=for-the-badge" alt="Visit USYTech Website"></a>
+<br><br>
+<a href="mailto:contact@usytech.com">contact@usytech.com</a>
+<br><br>
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
-<h3 align="center">Your Vision | Our Engineering | One Team</h3>
+<p align="center"><a href="https://usytech.com/work/">Explore Our Work</a></p>
 
-<p align="center">
-United States | United Kingdom | Egypt
-</p>
+<h3 align="center">ENGINEERING WITHOUT BORDERS</h3>
 
-<p align="center">
-© USYTech Software | All rights reserved
-</p>
+<p align="center">© 2027 USYTech Software | All rights reserved</p>
