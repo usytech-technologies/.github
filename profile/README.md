@@ -20,11 +20,8 @@
 
 ---
 
-<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/section-accent.svg" width="40" alt=""></div>
-
-<h2 align="center">About USYTech</h2>
-
-<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/section-gradient.svg" width="80%" alt=""></div>
+<a id="about-usytech"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-about-usytech.svg" width="100%" alt="About USYTech"></div>
 
 <p align="center">
 USYTech is a global technology partner transforming complex business challenges into scalable, intelligent digital solutions
@@ -36,7 +33,8 @@ From product discovery and design to software engineering and continuous support
 
 ---
 
-<h2 align="center">Our Leadership</h2>
+<a id="our-leadership"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-our-leadership.svg" width="100%" alt="Our Leadership"></div>
 
 <table>
 <tr>
@@ -77,7 +75,8 @@ With over 30 years of experience in software delivery, Peter has led engineering
 
 ---
 
-<h2 align="center">USYTech in Numbers</h2>
+<a id="usytech-in-numbers"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-usytech-in-numbers.svg" width="100%" alt="USYTech in Numbers"></div>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/21-established.png" width="18%" alt="Established 2012"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/22-projects.png" width="18%" alt="47+ Projects Delivered"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/23-industries.png" width="18%" alt="10+ Industries Served"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/24-offices.png" width="18%" alt="3 Global Offices"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/25-products.png" width="18%" alt="7 In-House Products">
@@ -85,7 +84,8 @@ With over 30 years of experience in software delivery, Peter has led engineering
 
 ---
 
-<h2 align="center">Our Engineering Capabilities</h2>
+<a id="our-engineering-capabilities"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-our-engineering-capabilities.svg" width="100%" alt="Our Engineering Capabilities"></div>
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/26-custom-software.png?v=3" width="23%" alt="Custom Software Development"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/27-product-engineering.png?v=3" width="23%" alt="End-to-End Product Engineering"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/28-ai-machine-learning.png?v=3" width="23%" alt="Artificial Intelligence &amp; Machine Learning"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/29-generative-ai.png?v=3" width="23%" alt="Generative AI &amp; Agentic Systems">
@@ -101,7 +101,8 @@ With over 30 years of experience in software delivery, Peter has led engineering
 
 ---
 
-<h2 align="center">Technology Stack</h2>
+<a id="technology-stack"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-technology-stack.svg" width="100%" alt="Technology Stack"></div>
 
 <h3 align="center">Frontend</h3>
 
@@ -223,7 +224,8 @@ With over 30 years of experience in software delivery, Peter has led engineering
 
 ---
 
-<h2 align="center">Business Portfolio &amp; Industry Expertise</h2>
+<a id="business-portfolio--industry-expertise"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-business-portfolio-industry-expertise.svg" width="100%" alt="Business Portfolio &amp; Industry Expertise"></div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/73-healthcare.png?v=20261211-04" width="49%" alt="Healthcare Technology"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/74-clinical-research.png?v=20261211-04" width="49%" alt="Clinical Research"><br>
@@ -240,7 +242,8 @@ With over 30 years of experience in software delivery, Peter has led engineering
 
 ---
 
-## USYTech Business Portfolio 2027
+<a id="usytech-business-portfolio-2027"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-usytech-business-portfolio-2027.svg" width="100%" alt="USYTech Business Portfolio 2027"></div>
 
 <p align="center">
   <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
@@ -267,7 +270,8 @@ Explore our complete business portfolio, engineering capabilities, industry expe
 
 ---
 
-## Our Proprietary Software Products
+<a id="our-proprietary-software-products"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-our-proprietary-software-products.svg" width="100%" alt="Our Proprietary Software Products"></div>
 
 Seven in-house software products developed by USYTech and Rover Engineering, demonstrating our expertise in artificial intelligence, mobile applications, automation, and digital product engineering
 
@@ -349,7 +353,8 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ---
 
-<h2 align="center">Our Global Offices</h2>
+<a id="our-global-offices"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-our-global-offices.svg" width="100%" alt="Our Global Offices"></div>
 
 <h3 align="center">Three Countries &nbsp; | &nbsp; One Global Vision</h3>
 
@@ -389,7 +394,8 @@ Cairo
 
 ---
 
-<h2 align="center">Our Global Digital Presence</h2>
+<a id="our-global-digital-presence"></a>
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/heading-our-global-digital-presence.svg" width="100%" alt="Our Global Digital Presence"></div>
 
 <h3 align="center">Social Media &amp; Video</h3>
 
