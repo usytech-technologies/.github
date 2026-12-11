@@ -78,16 +78,29 @@
 
 ---
 
-## About USYTech
+<h2 align="center">About USYTech</h2>
 
-With offices in the United States, United Kingdom, and Egypt, we partner with startups, growing businesses, and enterprises worldwide to transform complex business challenges into reliable, scalable, and intelligent digital solutions
+<p align="center">
+USYTech is a global technology partner transforming complex business challenges into scalable, intelligent digital solutions
+</p>
 
-From business discovery and product design to software engineering, deployment, and continuous support, we work as an extension of our clients' teams
+<p align="center">
+From product discovery and design to software engineering and continuous support, we work as an extension of our clients' teams, turning ambitious ideas into impactful technology
+</p>
 
-## Company Highlights
+---
 
-| Founded | Projects Delivered | Industries Served | Global Offices | In-House Products |
+<h2 align="center">USYTech in Numbers</h2>
+
+<div align="center">
+
+| Established | Projects Delivered | Industries Served | Global Offices | In-House Products |
 | :---: | :---: | :---: | :---: | :---: |
+| 2012 | 47+ | 10+ | 3 | 7 |
+
+</div>
+
+---: | :---: | :---: | :---: | :---: |
 | 2012 | 47+ | 10+ | 3 | 7 |
 
 ---
