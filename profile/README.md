@@ -20,64 +20,6 @@
 
 ---
 
-<h2 align="center">Our Global Digital Presence</h2>
-
-<h3 align="center">Social Media &amp; Video</h3>
-
-<p align="center">
-<a href="https://www.linkedin.com/company/usy-tech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/01-linkedin.png" width="110" alt="LinkedIn"></a> &nbsp; <a href="https://www.facebook.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/02-facebook.png" width="110" alt="Facebook"></a> &nbsp; <a href="https://www.youtube.com/@USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/03-youtube.png" width="110" alt="YouTube"></a> &nbsp; <a href="https://www.instagram.com/usytech.software/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/04-instagram.png" width="110" alt="Instagram"></a> &nbsp; <a href="https://x.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/05-x.png" width="110" alt="X"></a> &nbsp; <a href="https://www.reddit.com/user/USYTech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/06-reddit.png" width="110" alt="Reddit"></a>
-</p>
-
----
-
-<h3 align="center">Technology Directories</h3>
-
-<p align="center">
-<a href="https://clutch.co/profile/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/07-clutch.png" width="110" alt="Clutch"></a>
-&nbsp; &nbsp;
-<a href="https://techbehemoths.com/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/08-techbehemoths.png" width="110" alt="TechBehemoths"></a>
-&nbsp; &nbsp;
-<a href="https://www.goodfirms.co/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/09-goodfirms.png" width="110" alt="GoodFirms"></a>
-&nbsp; &nbsp;
-<a href="https://www.designrush.com/agency/profile/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/10-designrush.png" width="110" alt="DesignRush"></a>
-</p>
-
-<p align="center">
-<a href="https://techreviewer.co/companies/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/11-techreviewer.png" width="110" alt="TechReviewer"></a>
-&nbsp; &nbsp;
-<a href="https://www.sortlist.com/agency/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/12-sortlist.png" width="110" alt="Sortlist"></a>
-&nbsp; &nbsp;
-<a href="https://themanifest.com/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/13-the-manifest.png" width="110" alt="The Manifest"></a>
-&nbsp; &nbsp;
-<a href="https://www.g2.com/products/usytech/reviews"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/14-g2.png" width="110" alt="G2"></a>
-</p>
-
----
-
-<h3 align="center">Design, Portfolio &amp; Development</h3>
-
-<p align="center">
-<a href="https://www.behance.net/usytech-software"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/15-behance.png" width="110" alt="Behance"></a>
-&nbsp; &nbsp;
-<a href="https://dribbble.com/usytech-software"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/16-dribbble.png" width="110" alt="Dribbble"></a>
-&nbsp; &nbsp;
-<a href="https://github.com/usytech-technologies"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/17-github.png" width="110" alt="GitHub"></a>
-</p>
-
----
-
-<h3 align="center">Corporate Profiles &amp; Reviews</h3>
-
-<p align="center">
-<a href="https://www.crunchbase.com/organization/usy-tech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/18-crunchbase.png" width="110" alt="Crunchbase"></a>
-&nbsp; &nbsp;
-<a href="https://theorg.com/org/usy-tech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/19-the-org.png" width="110" alt="The Org"></a>
-&nbsp; &nbsp;
-<a href="https://www.trustpilot.com/review/usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/20-trustpilot.png" width="110" alt="Trustpilot"></a>
-</p>
-
----
-
 <h2 align="center">About USYTech</h2>
 
 <p align="center">
@@ -90,120 +32,37 @@ From product discovery and design to software engineering and continuous support
 
 ---
 
+<h2 align="center">Our Leadership</h2>
+
+<table>
+<tr>
+<td width="30%" align="center" valign="middle">
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/peter-lomenzo.png" width="220" alt="Peter Lomenzo">
+</td>
+<td valign="middle">
+<h3>Peter Lomenzo</h3>
+<strong>Chief Executive Officer · USYTech &amp; Rover Engineering</strong><br>
+Stanford University<br><br>
+With over 30 years of experience in software delivery and technology leadership, Peter has led engineering at Amazon and IMDb, delivered multi-million-dollar Fortune 500 programs at Accenture and managed software development at Citi
+</td>
+</tr>
+</table>
+
+<table align="center">
+<tr>
+<td align="center" width="260"><h3>30+</h3>Years of Experience</td>
+<td align="center" width="260"><h3>100+</h3>Team Members Led</td>
+<td align="center" width="260"><h3>$10M+</h3>Annual Delivery Ownership</td>
+</tr>
+</table>
+
+---
+
 <h2 align="center">USYTech in Numbers</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/21-established.png" width="18%" alt="Established 2012"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/22-projects.png" width="18%" alt="47+ Projects Delivered"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/23-industries.png" width="18%" alt="10+ Industries Served"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/24-offices.png" width="18%" alt="3 Global Offices"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/25-products.png" width="18%" alt="7 In-House Products">
 </p>
-
----
-
-## USYTech Business Portfolio 2027
-
-<p align="center">
-  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
-    <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/USYTech%20Business%20Portfolio%202027-01.png" width="100%" alt="USYTech Business Portfolio 2027">
-  </a>
-</p>
-
-Explore our complete business portfolio, engineering capabilities, industry expertise, digital transformation projects, and proprietary software products
-
-<p align="center">
-  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
-    <img src="https://img.shields.io/badge/View_Business_Portfolio-2027-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Business Portfolio">
-  </a>
-  <a href="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech-Business-Portfolio-2027.pdf">
-    <img src="https://img.shields.io/badge/Download_PDF-2027-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Business Portfolio">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
-    Explore All 17 Portfolio Pages
-  </a>
-</p>
-
----
-
-## Our Proprietary Software Products
-
-Seven in-house software products developed by USYTech and Rover Engineering, demonstrating our expertise in artificial intelligence, mobile applications, automation, and digital product engineering
-
-### 01. Too Many Tomatoes
-
-<p align="center">
-  <a href="https://roverengineering.co.uk/too-many-tomatoes/">
-    <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Too%20Many%20Tomatoes%20Product%20Showcase.png" width="100%" alt="Too Many Tomatoes">
-  </a>
-</p>
-
-An AI-powered gardening journal that combines plant image analysis with digital garden tracking, helping users document plant growth and manage their gardening activities
-
-[Explore Too Many Tomatoes](https://roverengineering.co.uk/too-many-tomatoes/)
-
----
-
-### 02. Sheep
-
-<p align="center">
-  <a href="https://roverengineering.co.uk/sheep/">
-    <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/USYTech%20Sheep%20App%20Marketing%20Poster.png" width="100%" alt="Sheep">
-  </a>
-</p>
-
-A mobile flock management and lambing tracking application designed to help farmers organize livestock records and simplify everyday farm management
-
-[Explore Sheep](https://roverengineering.co.uk/sheep/)
-
----
-
-### 03. Kitchen Sink
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Kitchen%20Sink_%20Sun%20Tracking%20%26%20Carbon%20Awareness.png" width="100%" alt="Kitchen Sink">
-</p>
-
-An intelligent mobile application combining sun tracking, location-based mapping, golden-hour insights, and AI-powered carbon logging
-
----
-
-### 04. Nexus
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Nexus%20AI%20Testing%20Platform%20Poster.png" width="100%" alt="Nexus">
-</p>
-
-An AI-powered software testing platform that combines natural-language test instructions, intelligent automation, and human-in-the-loop workflows to support quality assurance
-
----
-
-### 05. Calendar Sync
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Neon%20Calendar%20Sync%20Dashboard.png" width="100%" alt="Calendar Sync">
-</p>
-
-A rule-based calendar synchronization solution designed to automate scheduling coordination and synchronize events across multiple calendars
-
----
-
-### 06. Rover Planet
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Rover%20Planet%20Sustainable%20Lifestyle%20Showcase.png" width="100%" alt="Rover Planet">
-</p>
-
-A sustainable lifestyle mobile platform delivering curated environmental content and promoting awareness of sustainable everyday living
-
----
-
-### 07. Logio
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Logio%20AI%20Executive%20Insights%20Showcase.png" width="100%" alt="Logio">
-</p>
-
-An AI-powered engineering intelligence platform that transforms project delivery data into executive insights, helping teams identify risks and understand delivery performance
 
 ---
 
@@ -362,6 +221,115 @@ An AI-powered engineering intelligence platform that transforms project delivery
 
 ---
 
+## USYTech Business Portfolio 2027
+
+<p align="center">
+  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
+    <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/USYTech%20Business%20Portfolio%202027-01.png" width="100%" alt="USYTech Business Portfolio 2027">
+  </a>
+</p>
+
+Explore our complete business portfolio, engineering capabilities, industry expertise, digital transformation projects, and proprietary software products
+
+<p align="center">
+  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
+    <img src="https://img.shields.io/badge/View_Business_Portfolio-2027-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Business Portfolio">
+  </a>
+  <a href="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech-Business-Portfolio-2027.pdf">
+    <img src="https://img.shields.io/badge/Download_PDF-2027-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Business Portfolio">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
+    Explore All 17 Portfolio Pages
+  </a>
+</p>
+
+---
+
+## Our Proprietary Software Products
+
+Seven in-house software products developed by USYTech and Rover Engineering, demonstrating our expertise in artificial intelligence, mobile applications, automation, and digital product engineering
+
+### 01. Too Many Tomatoes
+
+<p align="center">
+  <a href="https://roverengineering.co.uk/too-many-tomatoes/">
+    <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Too%20Many%20Tomatoes%20Product%20Showcase.png" width="100%" alt="Too Many Tomatoes">
+  </a>
+</p>
+
+An AI-powered gardening journal that combines plant image analysis with digital garden tracking, helping users document plant growth and manage their gardening activities
+
+[Explore Too Many Tomatoes](https://roverengineering.co.uk/too-many-tomatoes/)
+
+---
+
+### 02. Sheep
+
+<p align="center">
+  <a href="https://roverengineering.co.uk/sheep/">
+    <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/USYTech%20Sheep%20App%20Marketing%20Poster.png" width="100%" alt="Sheep">
+  </a>
+</p>
+
+A mobile flock management and lambing tracking application designed to help farmers organize livestock records and simplify everyday farm management
+
+[Explore Sheep](https://roverengineering.co.uk/sheep/)
+
+---
+
+### 03. Kitchen Sink
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Kitchen%20Sink_%20Sun%20Tracking%20%26%20Carbon%20Awareness.png" width="100%" alt="Kitchen Sink">
+</p>
+
+An intelligent mobile application combining sun tracking, location-based mapping, golden-hour insights, and AI-powered carbon logging
+
+---
+
+### 04. Nexus
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Nexus%20AI%20Testing%20Platform%20Poster.png" width="100%" alt="Nexus">
+</p>
+
+An AI-powered software testing platform that combines natural-language test instructions, intelligent automation, and human-in-the-loop workflows to support quality assurance
+
+---
+
+### 05. Calendar Sync
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Neon%20Calendar%20Sync%20Dashboard.png" width="100%" alt="Calendar Sync">
+</p>
+
+A rule-based calendar synchronization solution designed to automate scheduling coordination and synchronize events across multiple calendars
+
+---
+
+### 06. Rover Planet
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Rover%20Planet%20Sustainable%20Lifestyle%20Showcase.png" width="100%" alt="Rover Planet">
+</p>
+
+A sustainable lifestyle mobile platform delivering curated environmental content and promoting awareness of sustainable everyday living
+
+---
+
+### 07. Logio
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/Logio%20AI%20Executive%20Insights%20Showcase.png" width="100%" alt="Logio">
+</p>
+
+An AI-powered engineering intelligence platform that transforms project delivery data into executive insights, helping teams identify risks and understand delivery performance
+
+---
+
 <h2 align="center">Our Global Offices</h2>
 
 <h3 align="center">Three Countries &nbsp; | &nbsp; One Global Vision</h3>
@@ -399,6 +367,64 @@ Cairo
 </tr>
 </table>
 </div>
+
+---
+
+<h2 align="center">Our Global Digital Presence</h2>
+
+<h3 align="center">Social Media &amp; Video</h3>
+
+<p align="center">
+<a href="https://www.linkedin.com/company/usy-tech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/01-linkedin.png" width="110" alt="LinkedIn"></a> &nbsp; <a href="https://www.facebook.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/02-facebook.png" width="110" alt="Facebook"></a> &nbsp; <a href="https://www.youtube.com/@USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/03-youtube.png" width="110" alt="YouTube"></a> &nbsp; <a href="https://www.instagram.com/usytech.software/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/04-instagram.png" width="110" alt="Instagram"></a> &nbsp; <a href="https://x.com/USYTech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/05-x.png" width="110" alt="X"></a> &nbsp; <a href="https://www.reddit.com/user/USYTech/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/06-reddit.png" width="110" alt="Reddit"></a>
+</p>
+
+---
+
+<h3 align="center">Technology Directories</h3>
+
+<p align="center">
+<a href="https://clutch.co/profile/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/07-clutch.png" width="110" alt="Clutch"></a>
+&nbsp; &nbsp;
+<a href="https://techbehemoths.com/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/08-techbehemoths.png" width="110" alt="TechBehemoths"></a>
+&nbsp; &nbsp;
+<a href="https://www.goodfirms.co/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/09-goodfirms.png" width="110" alt="GoodFirms"></a>
+&nbsp; &nbsp;
+<a href="https://www.designrush.com/agency/profile/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/10-designrush.png" width="110" alt="DesignRush"></a>
+</p>
+
+<p align="center">
+<a href="https://techreviewer.co/companies/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/11-techreviewer.png" width="110" alt="TechReviewer"></a>
+&nbsp; &nbsp;
+<a href="https://www.sortlist.com/agency/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/12-sortlist.png" width="110" alt="Sortlist"></a>
+&nbsp; &nbsp;
+<a href="https://themanifest.com/company/usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/13-the-manifest.png" width="110" alt="The Manifest"></a>
+&nbsp; &nbsp;
+<a href="https://www.g2.com/products/usytech/reviews"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/14-g2.png" width="110" alt="G2"></a>
+</p>
+
+---
+
+<h3 align="center">Design, Portfolio &amp; Development</h3>
+
+<p align="center">
+<a href="https://www.behance.net/usytech-software"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/15-behance.png" width="110" alt="Behance"></a>
+&nbsp; &nbsp;
+<a href="https://dribbble.com/usytech-software"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/16-dribbble.png" width="110" alt="Dribbble"></a>
+&nbsp; &nbsp;
+<a href="https://github.com/usytech-technologies"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/17-github.png" width="110" alt="GitHub"></a>
+</p>
+
+---
+
+<h3 align="center">Corporate Profiles &amp; Reviews</h3>
+
+<p align="center">
+<a href="https://www.crunchbase.com/organization/usy-tech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/18-crunchbase.png" width="110" alt="Crunchbase"></a>
+&nbsp; &nbsp;
+<a href="https://theorg.com/org/usy-tech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/19-the-org.png" width="110" alt="The Org"></a>
+&nbsp; &nbsp;
+<a href="https://www.trustpilot.com/review/usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/20-trustpilot.png" width="110" alt="Trustpilot"></a>
+</p>
 
 ---
 
