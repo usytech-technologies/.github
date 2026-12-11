@@ -20,7 +20,11 @@
 
 ---
 
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/section-accent.svg" width="40" alt=""></div>
+
 <h2 align="center">About USYTech</h2>
+
+<div align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/section-gradient.svg" width="80%" alt=""></div>
 
 <p align="center">
 USYTech is a global technology partner transforming complex business challenges into scalable, intelligent digital solutions
