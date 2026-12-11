@@ -8,21 +8,19 @@
 
 <p>United States &nbsp; | &nbsp; United Kingdom &nbsp; | &nbsp; Egypt</p>
 
-<a href="https://usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-website.svg" width="156" alt="Website"></a>
+<a href="https://usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-website.svg?v=2" width="156" alt="Website"></a>
 &nbsp;
-<a href="#usytech-business-portfolio-2027"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-portfolio.svg" width="156" alt="Portfolio"></a>
+<a href="#usytech-business-portfolio-2027"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-portfolio.svg?v=2" width="156" alt="Portfolio"></a>
 &nbsp;
-<a href="#our-proprietary-software-products"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-products.svg" width="156" alt="Products"></a>
+<a href="#our-proprietary-software-products"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-products.svg?v=2" width="156" alt="Products"></a>
 &nbsp;
-<a href="#connect-with-usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-contact.svg" width="156" alt="Contact Us"></a>
+<a href="#connect-with-usytech"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/nav-contact.svg?v=2" width="156" alt="Contact Us"></a>
 
 </div>
 
 ---
 
 <h2 align="center">Our Global Digital Presence</h2>
-
-<p align="center">20 Digital Platforms</p>
 
 <h3 align="center">Social Media &amp; Video</h3>
 
