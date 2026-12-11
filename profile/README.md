@@ -2,8 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech%20Engineering%20Software%20Banner.png?v=20261211" width="100%" alt="USYTech Software Engineering Banner">
 
-<h1>USYTech Software</h1>
-<h2>Engineering Software That Scales with Your Business</h2>
+<h1 align="center">USYTech Software<br><sub>Engineering Software That Scales with Your Business</sub></h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&amp;weight=600&amp;size=22&amp;duration=3500&amp;pause=1200&amp;color=9563E8&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=50&amp;lines=Global+Product+Engineering;Artificial+Intelligence+%26+Agentic+Systems;Building+Scalable+Digital+Platforms" alt="Global Product Engineering and Artificial Intelligence">
 
@@ -15,7 +14,7 @@
 <a href="#our-proprietary-software-products"><img src="https://img.shields.io/badge/Our_Products-087EA4?style=for-the-badge" alt="Our Products"></a>
 <a href="#connect-with-usytech"><img src="https://img.shields.io/badge/Contact_Us-7952B3?style=for-the-badge" alt="Contact Us"></a>
 
-<p><a href="https://roverengineering.co.uk/">USYTech Software &amp; Rover Engineering</a></p>
+<p align="center"><a href="https://usytech.com">usytech.com</a></p>
 
 </div>
 
