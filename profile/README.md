@@ -404,16 +404,12 @@ Cairo
 
 <a id="lets-build-something-extraordinary"></a>
 <div align="center">
-<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-heading.svg" width="100%" alt="Let's Build Something Extraordinary — Great technology begins with great partnerships">
-<br><br>
-<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-usytech-card.svg" width="48%" alt="USYTech"> <img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-rover-card.svg" width="48%" alt="Rover Engineering"><br>
-<a href="https://usytech.com/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-usytech-website.svg" width="48%" alt="Visit USYTech website"></a> <a href="https://roverengineering.co.uk/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-rover-website.svg" width="48%" alt="Visit Rover Engineering website"></a><br>
-<a href="mailto:contact@usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-usytech-email.svg" width="48%" alt="contact@usytech.com"></a> <a href="mailto:contact-us@roverengineering.co.uk"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-rover-email.svg" width="48%" alt="contact-us@roverengineering.co.uk"></a><br>
-
-<br>
-<a href="https://usytech.com/work/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-explore.svg" width="250" alt="Explore Our Work"></a>
+<img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-heading-v2.svg" width="100%" alt="Let's Build Something Extraordinary"><br>
+<a href="https://usytech.com/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-usytech-card-v2.svg" width="46%" alt="USYTech — Visit Website"></a>&nbsp; &nbsp;<a href="https://roverengineering.co.uk/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-rover-card-v2.svg" width="46%" alt="Rover Engineering — Visit Website"></a><br>
+<a href="mailto:contact@usytech.com"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-usytech-email-v2.svg" width="46%" alt="contact@usytech.com"></a>&nbsp; &nbsp;<a href="mailto:contact-us@roverengineering.co.uk"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-rover-email-v2.svg" width="46%" alt="contact-us@roverengineering.co.uk"></a><br><br>
+<a href="https://usytech.com/work/"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-explore-v2.svg" width="200" alt="Explore Our Work"></a>
 </div>
 
 ---
 
-<p align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-signature.svg" width="100%" alt="ENGINEERING WITHOUT BORDERS | © 2027 USYTech Software | All rights reserved"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/footer-signature-v2.svg" width="100%" alt="ENGINEERING WITHOUT BORDERS | © 2027 USYTech Software | All rights reserved"></p>
