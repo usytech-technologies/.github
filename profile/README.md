@@ -16,13 +16,9 @@ UNITED STATES · UNITED KINGDOM · EGYPT
 </p>
 
 <p align="center">
-<a href="https://usytech.com">Website</a> |
-<a href="https://roverengineering.co.uk">Rover Engineering</a> |
-<a href="https://www.linkedin.com/company/usy-tech">LinkedIn</a> |
-<a href="https://www.facebook.com/USYTech">Facebook</a> |
-<a href="https://www.instagram.com/usytech.software/">Instagram</a> |
-<a href="https://www.behance.net/usytech-software">Behance</a> |
-<a href="https://clutch.co/profile/usytech">Clutch</a>
+  <a href="https://usytech.com">USYTech Software</a> |
+  <a href="https://roverengineering.co.uk/">Rover Engineering</a> |
+  <a href="#connect-with-usytech">Connect With Us</a>
 </p>
 
 ---
@@ -231,24 +227,124 @@ From business discovery and product design to software engineering, deployment, 
 ## Connect With USYTech
 
 <p align="center">
-  <a href="https://usytech.com">Website</a> |
-  <a href="https://roverengineering.co.uk">Rover Engineering</a> |
-  <a href="https://usytech.com/work/">Our Work</a>
+Explore our official websites, social media channels, technology directories, professional portfolios, and global business profiles.
+</p>
+
+<h3 align="center">Official Websites</h3>
+
+<p align="center">
+  <a href="https://usytech.com">
+    <img src="https://img.shields.io/badge/USYTech-Official_Website-7952B3?style=for-the-badge" alt="USYTech Official Website">
+  </a>
+  <a href="https://roverengineering.co.uk/">
+    <img src="https://img.shields.io/badge/Rover_Engineering-Official_Website-7952B3?style=for-the-badge" alt="Rover Engineering Official Website">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/company/usy-tech">LinkedIn</a> |
-  <a href="https://www.facebook.com/USYTech">Facebook</a> |
-  <a href="https://www.instagram.com/usytech.software/">Instagram</a> |
-  <a href="https://x.com/USYTech">X</a> |
-  <a href="https://www.youtube.com/@USYTech">YouTube</a>
+  <a href="https://usytech.com/work/">Explore Our Work</a>
+</p>
+
+---
+
+<h3 align="center">Social Media</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/company/usy-tech/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.facebook.com/USYTech">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+  </a>
+  <a href="https://www.instagram.com/usytech.software/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://x.com/USYTech">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="https://www.youtube.com/@USYTech">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+</p>
+
+---
+
+<h3 align="center">Software Engineering & Technology Directories</h3>
+
+<p align="center">
+  <a href="https://clutch.co/profile/usytech">
+    <img src="https://img.shields.io/badge/Clutch-7952B3?style=for-the-badge" alt="Clutch">
+  </a>
+  <a href="https://techbehemoths.com/company/usytech">
+    <img src="https://img.shields.io/badge/TechBehemoths-7952B3?style=for-the-badge" alt="TechBehemoths">
+  </a>
+  <a href="https://www.goodfirms.co/company/usytech">
+    <img src="https://img.shields.io/badge/GoodFirms-7952B3?style=for-the-badge" alt="GoodFirms">
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://www.behance.net/usytech-software">Behance</a> |
-  <a href="https://dribbble.com/usytech-software">Dribbble</a> |
-  <a href="https://clutch.co/profile/usytech">Clutch</a> |
-  <a href="https://github.com/usytech-technologies">GitHub</a>
+  <a href="https://www.designrush.com/agency/profile/usytech">
+    <img src="https://img.shields.io/badge/DesignRush-7952B3?style=for-the-badge" alt="DesignRush">
+  </a>
+  <a href="https://trusteditfirms.com/company/usytech/">
+    <img src="https://img.shields.io/badge/Trusted_IT_Firms-7952B3?style=for-the-badge" alt="Trusted IT Firms">
+  </a>
+  <a href="https://techreviewer.co/companies/usytech">
+    <img src="https://img.shields.io/badge/TechReviewer-7952B3?style=for-the-badge" alt="TechReviewer">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.sortlist.com/agency/usytech">
+    <img src="https://img.shields.io/badge/Sortlist-7952B3?style=for-the-badge" alt="Sortlist">
+  </a>
+  <a href="https://themanifest.com/company/usytech">
+    <img src="https://img.shields.io/badge/The_Manifest-7952B3?style=for-the-badge" alt="The Manifest">
+  </a>
+  <a href="https://www.g2.com/products/usytech/reviews">
+    <img src="https://img.shields.io/badge/G2-7952B3?style=for-the-badge" alt="G2">
+  </a>
+</p>
+
+---
+
+<h3 align="center">Design, Portfolio & Development</h3>
+
+<p align="center">
+  <a href="https://www.behance.net/usytech-software">
+    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance">
+  </a>
+  <a href="https://dribbble.com/usytech-software">
+    <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white" alt="Dribbble">
+  </a>
+  <a href="https://github.com/usytech-technologies">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
+
+---
+
+<h3 align="center">Business Profiles & Reviews</h3>
+
+<p align="center">
+  <a href="https://www.crunchbase.com/organization/usy-tech">
+    <img src="https://img.shields.io/badge/Crunchbase-0288D1?style=for-the-badge" alt="Crunchbase">
+  </a>
+  <a href="https://theorg.com/org/usy-tech">
+    <img src="https://img.shields.io/badge/The_Org-181717?style=for-the-badge" alt="The Org">
+  </a>
+  <a href="https://www.trustpilot.com/review/usytech.com">
+    <img src="https://img.shields.io/badge/Trustpilot-00B67A?style=for-the-badge&logo=trustpilot&logoColor=white" alt="Trustpilot">
+  </a>
+</p>
+
+---
+
+<h3 align="center">Business Inquiries</h3>
+
+<p align="center">
+For business inquiries, technology partnerships, and software engineering opportunities, please contact our teams through our official email addresses.
 </p>
 
 <p align="center">
