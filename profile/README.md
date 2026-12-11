@@ -101,7 +101,7 @@ From product discovery and design to software engineering and continuous support
 ## USYTech Business Portfolio 2027
 
 <p align="center">
-  <a href="https://github.com/usytech-technologies/business-portfolio/blob/main/USYTech%20Business%20Portfolio%202027.pdf">
+  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
     <img src="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/USYTech%20Business%20Portfolio%202027-01.png" width="100%" alt="USYTech Business Portfolio 2027">
   </a>
 </p>
@@ -109,16 +109,16 @@ From product discovery and design to software engineering and continuous support
 Explore our complete business portfolio, engineering capabilities, industry expertise, digital transformation projects, and proprietary software products
 
 <p align="center">
-  <a href="https://github.com/usytech-technologies/business-portfolio/blob/main/USYTech%20Business%20Portfolio%202027.pdf">
+  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
     <img src="https://img.shields.io/badge/View_Business_Portfolio-2027-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View Business Portfolio">
   </a>
-  <a href="https://raw.githubusercontent.com/usytech-technologies/business-portfolio/main/USYTech%20Business%20Portfolio%202027.pdf">
+  <a href="https://raw.githubusercontent.com/usytech-technologies/.github/main/USYTech-Business-Portfolio-2027.pdf">
     <img src="https://img.shields.io/badge/Download_PDF-2027-7952B3?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Business Portfolio">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/usytech-technologies/business-portfolio#complete-business-portfolio">
+  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
     Explore All 17 Portfolio Pages
   </a>
 </p>
@@ -355,7 +355,7 @@ An AI-powered engineering intelligence platform that transforms project delivery
 </div>
 
 <p align="center">
-  <a href="https://github.com/usytech-technologies/business-portfolio#readme">
+  <a href="https://github.com/usytech-technologies/.github/blob/main/USYTech-Business-Portfolio-2027.pdf">
     <img src="https://img.shields.io/badge/Explore_Our_Complete_Portfolio-7952B3?style=for-the-badge" alt="Explore Our Complete Portfolio">
   </a>
 </p>
