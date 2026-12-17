@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="205" viewBox="0 0 400 205" role="img" aria-label="USYTech Code DNA — Engineering Without Borders">
+<title>USYTech Code DNA — Engineering Without Borders</title>
+<defs>
+ <linearGradient id="brand" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#9455c4"/><stop offset=".5" stop-color="#9b78d2"/><stop offset="1" stop-color="#39b8d2"/></linearGradient>
+ <linearGradient id="ink" gradientUnits="userSpaceOnUse" x1="-30" x2="30" y1="0" y2="0"><stop stop-color="#a673e8"/><stop offset=".5" stop-color="#c7a8ff"/><stop offset="1" stop-color="#45cce7"/></linearGradient>
+ <linearGradient id="scanMask" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".25" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff"/><stop offset=".75" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <linearGradient id="beam" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#9272d6" stop-opacity="0"/><stop offset=".23" stop-color="#a787ea" stop-opacity=".50"/><stop offset=".5" stop-color="#d5c2ff" stop-opacity=".95"/><stop offset=".77" stop-color="#66d9ef" stop-opacity=".50"/><stop offset="1" stop-color="#44c8de" stop-opacity="0"/></linearGradient>
+ <g id="print" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-29 5V-11Q-29 -37 0 -37T29 -11V5"/>
+<path d="M-20 19V-11Q-20 -27 0 -27T20 -11V20"/>
+<path d="M-10 28V-11Q-10 -17 0 -17T10 -11V29"/>
+<path d="M0 35V-5"/>
+<path d="M-29 14V23M29 13V23"/></g>
+ <mask id="illum" maskUnits="userSpaceOnUse" x="-36" y="-43" width="72" height="85">
+   <rect x="-34" y="-10" width="68" height="20" fill="url(#scanMask)">
+    <animate attributeName="y" dur="4.8s" repeatCount="indefinite" values="-50;25;-50" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+   </rect>
+ </mask>
+ <clipPath id="printArea"><rect x="-35" y="-42" width="70" height="81" rx="10"/></clipPath>
+</defs>
+<style>
+ .tag{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:23px;font-weight:600;fill:#7951b1}
+ .copy{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:14px;fill:#626b76}
+ @media(prefers-color-scheme:dark){.tag{fill:#bd9bee}.copy{fill:#c9d1d9}}
+</style>
+<g transform="translate(200 63)">
+ <!-- The brackets remain still while the fingerprint is scanned. -->
+ <path d="M-47 -29 -73 0 -47 29" fill="none" stroke="#a56bd0" stroke-opacity=".18" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M47 -29 73 0 47 29" fill="none" stroke="#52b7d4" stroke-opacity=".19" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M-47 -29 -73 0 -47 29" fill="none" stroke="#9255c4" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M47 -29 73 0 47 29" fill="none" stroke="#39aecd" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <use xlink:href="#print" stroke="url(#brand)" stroke-width="2.7" opacity=".79"/>
+ <g mask="url(#illum)">
+  <use xlink:href="#print" stroke="url(#ink)" stroke-width="6" opacity=".27"/>
+  <use xlink:href="#print" stroke="url(#ink)" stroke-width="3.4" opacity="1"/>
+  <use xlink:href="#print" stroke="#f6faff" stroke-width=".85" opacity=".95"/>
+ </g>
+ <g clip-path="url(#printArea)">
+  <g transform="translate(0 0)">
+   <animateTransform attributeName="transform" type="translate" dur="4.8s" repeatCount="indefinite" values="0 -40;0 35;0 -40" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1"/>
+   <rect x="-34" y="-3.5" width="68" height="7" rx="3.5" fill="url(#beam)" opacity=".26"/>
+   <rect x="-34" y="-.7" width="68" height="1.4" rx=".7" fill="url(#beam)" opacity=".9"/>
+  </g>
+ </g>
+</g>
+<text x="200" y="150" class="tag" text-anchor="middle">Engineering Without Borders</text>
+<text x="200" y="180" class="copy" text-anchor="middle">© 2027 USYTech Software | All rights reserved</text>
+</svg>

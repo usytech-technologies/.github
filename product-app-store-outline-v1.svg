@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="34" viewBox="0 0 122 34" role="img" aria-label="App Store">
+<title>App Store</title>
+<defs>
+  <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#9563E8"/>
+    <stop offset="52%" stop-color="#A16BDD"/>
+    <stop offset="100%" stop-color="#28B8DB"/>
+  </linearGradient>
+</defs>
+<style>
+  .label {fill:#30323D}
+  .arrow {stroke:#7951C4}
+  @media (prefers-color-scheme: dark) {.label {fill:#E6EDF3} .arrow {stroke:#BAA2FF}}
+</style>
+<rect x="1" y="1" width="120" height="32" rx="8" fill="none" stroke="url(#brand)" stroke-width="1.2" stroke-opacity="0.85"/>
+<g fill="none" stroke="url(#brand)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="12.5" y="9.5" width="9" height="15" rx="2"/><path d="M16 21.5h2"/></g>
+<text class="label" x="31" y="17.4" dominant-baseline="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="600">App Store</text>
+<path class="arrow" d="M104 13h6v6 M110 13l-7 7" fill="none" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

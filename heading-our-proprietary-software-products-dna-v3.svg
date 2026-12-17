@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126">
+<title>Our Proprietary Software Products</title>
+<defs>
+<linearGradient id="base"><stop stop-color="#7952B3" stop-opacity="0"/><stop offset=".5" stop-color="#7952B3"/><stop offset="1" stop-color="#7952B3" stop-opacity="0"/></linearGradient>
+<linearGradient id="hex" x2="1" y2="1"><stop stop-color="#9563E8"/><stop offset="1" stop-color="#28B8DB"/></linearGradient>
+<linearGradient id="pulse"><stop stop-color="#9563E8" stop-opacity="0"/><stop offset=".45" stop-color="#9563E8"/><stop offset=".7" stop-color="#28B8DB"/><stop offset="1" stop-color="#28B8DB" stop-opacity="0"/></linearGradient>
+<clipPath id="track"><rect x="110" y="103" width="980" height="6"/></clipPath>
+</defs>
+<style>text{fill:#24292f}@media(prefers-color-scheme:dark){text{fill:#f0f6fc}}@media(prefers-reduced-motion:reduce){.moving{display:none}}</style>
+<rect x="576" y="12" width="48" height="5" rx="2.5" fill="#7952B3"/>
+<text x="600" y="68" font-family="Arial, Helvetica, sans-serif" font-size="39" font-weight="700" text-anchor="middle">Our Proprietary Software Products</text>
+<path d="M110 106 H1090" stroke="url(#base)" stroke-width="1.6"/>
+<g clip-path="url(#track)" class="moving"><rect x="-150" y="104.5" width="260" height="3" rx="1.5" fill="url(#pulse)"><animate attributeName="x" from="-150" to="1090" dur="2.8s" repeatCount="indefinite"/></rect></g>
+<path d="M600 94 L610.4 100 L610.4 112 L600 118 L589.6 112 L589.6 100 Z" fill="none" stroke="url(#hex)" stroke-width="1.8"/>
+</svg>
