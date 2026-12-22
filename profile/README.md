@@ -398,6 +398,8 @@ AI-powered Jira analytics for executive insights, delivery performance and risk 
 <a href="https://techbehemoths.com/company/usytech"><picture><source media="(min-width: 600px)" srcset="https://raw.githubusercontent.com/usytech-technologies/.github/main/08-techbehemoths.png?v=20261216-dark-v2"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/08-techbehemoths-mobile-v1.svg" width="110" alt="TechBehemoths"></picture></a>
 &nbsp; &nbsp;
 <a href="https://www.goodfirms.co/company/usytech"><picture><source media="(min-width: 600px)" srcset="https://raw.githubusercontent.com/usytech-technologies/.github/main/09-goodfirms.png?v=20261216-dark-v2"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/09-goodfirms-mobile-v1.svg" width="110" alt="GoodFirms"></picture></a>
+&nbsp; &nbsp;
+<a href="https://selectedfirms.co/agency/usytech"><picture><source media="(min-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/usytech-technologies/.github/main/84-selectedfirms-mobile-v1.svg"><source media="(min-width: 600px)" srcset="https://raw.githubusercontent.com/usytech-technologies/.github/main/84-selectedfirms.png"><img src="https://raw.githubusercontent.com/usytech-technologies/.github/main/84-selectedfirms-mobile-v1.svg" width="110" alt="SelectedFirms"></picture></a>
 </p>
 
 <p align="center">
